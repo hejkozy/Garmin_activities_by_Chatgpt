@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="월별 운동 횟수와 거리로 보는 개인 훈련 기록"><meta name="theme-color" content="#141d18"><title>나의 운동 로그</title><link rel="stylesheet" href="./style.css"></head>
+<body><main>
+<header><span><i></i> ON THE MOVE</span><span>TRAINING JOURNAL</span></header>
+<section class="hero"><p class="eyebrow">MONTH BY MONTH</p><h1>나의 운동 로그<span>.</span></h1><p>뛰고, 걷고, 산에 오른 시간을 모았어요.</p><p class="range" id="range"></p></section>
+<section aria-labelledby="summary"><div class="label">TRAINING TOTALS</div><h2 id="summary">월별 운동 요약</h2>
+<div class="stats"><article><span>총 운동 횟수</span><strong id="count">—</strong></article><article><span>총 이동 거리</span><strong id="distance">—</strong></article></div>
+<div id="chart" class="chart" aria-label="월별 이동 거리"></div>
+<table id="months"><caption>월별 운동 횟수와 거리</caption><thead><tr><th scope="col">기간</th><th scope="col">운동</th><th scope="col">거리</th></tr></thead><tbody></tbody></table>
+<p id="empty" role="status">아직 공개된 기록이 없어요.</p></section>
+<footer>월별 합계만 공개돼요. 개별 활동과 위치 기록은 포함하지 않아요.</footer>
+</main><script type="module" src="./summary.js"></script></body></html>
