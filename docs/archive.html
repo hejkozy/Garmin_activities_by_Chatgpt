@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="ko"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#131b16"><title>눈나의 운동 아카이브</title><meta name="description" content="가민 운동 CSV를 기기에서만 읽는 개인 운동 아카이브">
+<meta name="theme-color" content="#131b16"><title>눈나의 운동 아카이브</title><meta name="description" content="Garmin 운동 기록을 한눈에 보는 활동 대시보드">
 <meta name="robots" content="noindex,nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'none'; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
 <style>:root{color-scheme:dark;--bg:#131b16;--panel:#1c2720;--line:#3a4b40;--text:#f3f5eb;--soft:#b1c2b4;--accent:#dcf880;--dim:#27382d;font-family:system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);line-height:1.55;font-size:16px}button,input,select{font:inherit}button,select{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}button:disabled{opacity:.48;cursor:default}a{color:var(--accent)}[hidden]{display:none!important}.wrap{width:min(1080px,calc(100% - 48px));margin-inline:auto}.top{height:78px;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-size:15px;font-weight:850;letter-spacing:.11em;white-space:nowrap}.brand i{width:13px;height:13px;background:var(--accent);display:block;transform:rotate(-15deg);border-radius:3px}.brand span{color:var(--soft);font-size:11px;font-weight:600;margin-left:8px}.hero{isolation:isolate;position:relative;overflow:hidden;border:1px solid #3b5342;background:#24382b;border-radius:26px;min-height:286px;padding:35px 42px 24px;display:flex;flex-direction:column;justify-content:space-between}.contours{color:#a8d286;position:absolute;inset:0;width:100%;height:100%;opacity:.37;z-index:-1;pointer-events:none}.hero-copy{width:max-content;max-width:100%;text-shadow:0 2px 20px #17241c}.eyebrow{font-size:12px;font-weight:820;letter-spacing:.13em;color:var(--accent);margin:0 0 8px}.hero h1{font-size:clamp(2.45rem,6.5vw,4.3rem);line-height:1.11;letter-spacing:-.075em;margin:0 0 14px}.hero h1 span{color:var(--accent)}.hero-copy>p:last-child{margin:0;color:#dbe7d9}.hero-foot{display:flex;justify-content:space-between;gap:8px;margin-top:24px;color:#e4efdb;font-size:12px;letter-spacing:.04em;font-weight:700}.workspace{margin:34px 0 0}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}.section-head h2,h3,.dialog-body h2{margin:0;letter-spacing:-.04em}.section-head h2{font-size:clamp(1.5rem,4.6vw,2rem)}.actions,.filters,.chips{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.filters{justify-content:space-between;margin:16px 0}.secondary,.textbtn,.chips button,.primary,select,input[type=search]{border:1px solid var(--line);border-radius:9px;padding:8px 12px;background:var(--panel);color:var(--text);font-size:14px;min-height:40px}.textbtn{background:none;border-color:transparent;color:var(--soft);text-decoration:underline;text-underline-offset:4px}.chips button{border-radius:99px;padding-inline:14px}.chips button[aria-pressed=true],.primary{background:var(--accent);color:#1e2b1a;border-color:var(--accent);font-weight:780}input[type=search]{width:160px}select{appearance:none;padding-right:31px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23c9d8cb' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 11px center}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stat,.panel{border:1px solid var(--line);background:var(--panel);border-radius:13px}.stat{padding:14px 16px}.stat small,.chart .panel-title>span{color:var(--soft);font-size:14px}.stat strong{display:block;font-size:clamp(1.12rem,3.2vw,1.8rem);font-variant-numeric:tabular-nums;margin-top:4px;white-space:nowrap}.chart{margin-top:12px;padding:16px 19px 12px}.panel-title{display:flex;align-items:center;justify-content:space-between;gap:8px}.bars{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:14px}.bar-col{min-width:0;text-align:center;font-size:12px;color:var(--soft);font-variant-numeric:tabular-nums}.bar-track{display:flex;align-items:end;justify-content:center;height:76px;border-bottom:1px solid var(--line);margin-bottom:5px}.bar-fill{display:block;background:#a7ca8b;border-radius:5px 5px 0 0;width:min(54%,51px);min-height:1px}.bar-col:last-child .bar-fill{background:var(--accent)}.bar-val{color:var(--text);white-space:nowrap}.list-head{margin:34px 0 12px}#count{font-size:14px;font-weight:600;color:var(--soft);white-space:nowrap}.list{overflow:hidden}.row{display:grid;grid-template-columns:minmax(190px,1fr) repeat(4,minmax(64px,.3fr));gap:11px;width:100%;align-items:center;padding:13px 16px;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;font-size:14px}.row:last-child{border-bottom:0}.row:hover{background:var(--dim)}.row strong{display:block;overflow-wrap:anywhere}.row small,.metric span{color:var(--soft);font-size:12px}.metric{white-space:nowrap;font-variant-numeric:tabular-nums}.metric span{display:block}.empty{padding:28px 18px;color:var(--soft);margin:0}.notice{margin:11px 0;color:var(--accent);font-size:14px}.notice:empty{display:none}.more{display:block;margin:13px auto 0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}footer{color:var(--soft);font-size:14px;margin:28px 0;padding:16px 0;border-top:1px solid var(--line)}footer span{padding:0 4px}footer button{margin-left:4px}dialog{width:min(485px,calc(100% - 24px));border:1px solid var(--line);border-radius:16px;padding:0;color:var(--text);background:var(--panel)}dialog::backdrop{background:#080d09bb}.dialog-body{position:relative;padding:26px}.dialog-body h2{padding-right:28px}.dialog-body p{margin:10px 0 14px}.dialog-body label{display:block}.dialog-body input[type=password]{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;color:var(--text);margin-top:6px}.dialog-body input[type=file]{display:block;width:100%;margin-top:6px;font-size:14px}.x{position:absolute;right:12px;top:10px;background:transparent;border:0;color:var(--soft);font-size:24px;min-height:40px;min-width:40px}.small{font-size:14px;color:var(--soft)}hr{border:0;border-top:1px solid var(--line);margin:17px 0}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.detail-grid .stat{padding:9px 12px}
 @media(max-width:650px){.wrap{width:calc(100% - 28px)}.top{height:66px}.brand span{display:none}.hero{padding:26px 21px 16px;min-height:235px;border-radius:18px}.hero-foot{font-size:11px}.stats{grid-template-columns:1fr 1fr;gap:8px}.stat{padding:11px 12px}.section-head{gap:7px}.list-head{align-items:flex-start;flex-direction:column}.row{grid-template-columns:repeat(4,1fr);gap:7px;padding:12px}.row .summary{grid-column:1/-1}.row .metric{font-size:13px}.chart{padding:13px}.bars{gap:6px}.dialog-body{padding:20px}.contours{opacity:.28}}
@@ -11,10 +11,10 @@
 </style>
 <header class="top wrap"><a href="./" class="brand"><i></i> ON THE MOVE<span>TRAINING JOURNAL</span></a><button id="connect" class="secondary" type="button">운동 CSV 열기</button></header>
 <main class="wrap">
-<section class="hero"><svg class="contours" aria-hidden="true" viewBox="0 0 800 320" preserveAspectRatio="xMidYMid slice"><defs><path id="curve" d="M276 318C325 215 218 187 314 153S419 125 455 85 533 59 585 17 693 -15 812 19"/></defs><g fill="none" stroke="currentColor"><use href="#curve"/><use href="#curve" transform="translate(22 9)"/><use href="#curve" transform="translate(44 18)"/><use href="#curve" transform="translate(66 27)"/><use href="#curve" transform="translate(88 36)"/><use href="#curve" transform="translate(110 45)"/><use href="#curve" transform="translate(132 54)"/><use href="#curve" transform="translate(154 63)"/><use href="#curve" transform="translate(176 72)"/><use href="#curve" transform="translate(198 81)"/><use href="#curve" transform="translate(220 90)"/><use href="#curve" transform="translate(242 99)"/><use href="#curve" transform="translate(264 108)"/><use href="#curve" transform="translate(286 117)"/><use href="#curve" transform="translate(308 126)"/></g></svg><div class="hero-copy"><p class="eyebrow">PRIVATE ACTIVITY ARCHIVE</p><h1>눈나의<br>운동 아카이브<span>.</span></h1><p>중랑천 러닝부터 산길에서 보낸 하루까지.</p></div><div class="hero-foot"><span id="mode">CSV · 불러오기 전</span><span id="asof"></span></div></section>
+<section class="hero"><svg class="contours" aria-hidden="true" viewBox="0 0 800 320" preserveAspectRatio="xMidYMid slice"><defs><path id="curve" d="M276 318C325 215 218 187 314 153S419 125 455 85 533 59 585 17 693 -15 812 19"/></defs><g fill="none" stroke="currentColor"><use href="#curve"/><use href="#curve" transform="translate(22 9)"/><use href="#curve" transform="translate(44 18)"/><use href="#curve" transform="translate(66 27)"/><use href="#curve" transform="translate(88 36)"/><use href="#curve" transform="translate(110 45)"/><use href="#curve" transform="translate(132 54)"/><use href="#curve" transform="translate(154 63)"/><use href="#curve" transform="translate(176 72)"/><use href="#curve" transform="translate(198 81)"/><use href="#curve" transform="translate(220 90)"/><use href="#curve" transform="translate(242 99)"/><use href="#curve" transform="translate(264 108)"/><use href="#curve" transform="translate(286 117)"/><use href="#curve" transform="translate(308 126)"/></g></svg><div class="hero-copy"><p class="eyebrow">PRIVATE ACTIVITY ARCHIVE</p><h1>눈나의<br>운동 아카이브<span>.</span></h1><p>중랑천 러닝부터 산길에서 보낸 하루까지.</p></div><div class="hero-foot"><span id="mode">GARMIN · 기록 불러오는 중</span><span id="asof"></span></div></section>
 <section class="workspace" aria-label="운동 기록">
 <div class="section-head"><div><p class="eyebrow">TRAINING OVERVIEW</p><h2>훈련 한눈에</h2></div><div class="actions"><button id="demo" type="button" class="textbtn">예시 보기</button></div></div>
-<p class="small viewer-note">ChatGPT 로그인 없이 사용할 수 있어요. 기존 아카이브에서 <strong>전체 기간 · 전체 종목 → CSV 저장</strong>으로 받은 파일을 열어 주세요. 이 화면은 가민과 자동 동기화하지 않아요.</p>
+<p class="small viewer-note">GitHub에 이미 공개된 Garmin 기록을 불러와요. 개인 CSV를 따로 열면 그 파일은 현재 탭에만 표시돼요.</p>
 <p id="notice" role="status" aria-live="polite" class="notice"></p>
 <div class="filters" aria-label="기록 필터">
 <div id="sports" class="chips" aria-label="운동 유형"></div>
@@ -26,7 +26,7 @@
 <div class="panel list" id="activities"></div>
 <button id="more" type="button" class="secondary more" hidden>기록 더 보기</button>
 </section>
-<footer>파일은 서버에 보내지 않고 현재 탭에서만 읽어요. <span>·</span> <button class="textbtn" id="clear" type="button" hidden>이 탭에서 기록 닫기</button> <a class="viewer-back" href="./">공개 운동 요약</a></footer>
+<footer><a class="viewer-back" href="/strava-activities/">데이터 출처: Garmin 활동 대시보드</a> <span>·</span> <button class="textbtn" id="clear" type="button" hidden>이 탭에서 기록 닫기</button> <a class="viewer-back" href="./">공개 운동 요약</a></footer>
 </main>
 <dialog id="setup"><section class="dialog-body"><button id="close" type="button" class="x" aria-label="닫기">×</button><p class="eyebrow">LOCAL ACTIVITY FILE</p><h2>운동 CSV 열기</h2><p>기존 운동 아카이브의 CSV 또는 Garmin Connect 활동 목록 CSV를 선택해 주세요.</p><label class="upload">운동 CSV 파일<input type="file" id="csv" accept=".csv,text/csv"></label><p class="small">서버에 전송하거나 이 사이트에 저장하지 않아요. 탭을 닫거나 새로고침하면 불러온 기록은 화면에서 사라져요.</p><p id="setup-status" role="status"></p></section></dialog>
 <dialog id="detail"><section class="dialog-body"><button id="detail-close" class="x" type="button" aria-label="닫기">×</button><div id="detail-body"></div></section></dialog>
@@ -42,11 +42,11 @@ function time(x){if(!Number.isFinite(x))return '—';const sec=Math.round(x);ret
 function speed(a){if(!a.m||!a.s||a.m<100 || !['run','trail','hike'].includes(a.sport)) return '—'; const n=Math.round(a.s/(a.m/1000));return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')+' /km'}
 function sport(v){const s=String(v??'').toLowerCase();return /trail|트레일/.test(s)?'trail':/hik|walk|등산|하이킹|걷기|산책/.test(s)?'hike':/run|러닝|달리기|런닝/.test(s)?'run':/cycl|bik|자전거|사이클/.test(s)?'bike':'other'}
 const valid = a => /^\d{4}-\d{2}-\d{2}$/.test(a.date) && a.name && sports.includes(a.sport);
-let records=[],updated='',source='';
+let records=[],updated='',source='',remoteRecords=[],remoteUpdated='',remotePhase='loading';
 let demo=false,selected='all',pageSize=20;
 function day(offset,from=KST()){const d=new Date(from+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+offset);return d.toISOString().slice(0,10)}
 const sample = [{name:'예시: 공원 러닝',sport:'run',m:5200,s:1850,hr:141,maxHr:156,gain:31},{name:'예시: 숲길 트레일',sport:'trail',m:9400,s:4412,hr:154,maxHr:172,gain:324},{name:'예시: 능선 하이킹',sport:'hike',m:6400,s:9120,hr:118,maxHr:142,gain:413},{name:'예시: 주말 라이딩',sport:'bike',m:21000,s:4240,hr:128,maxHr:145,gain:140}].map((a,i)=>({...a,date:day(-[0,7,35,63][i]),id:'demo-'+i}));
-const sourceRecords=()=>demo?sample:records;
+const sourceRecords=()=>demo?sample:source==='CSV'?records:remoteRecords;
 let shown=[];
 function filtered(){
   const q=$('query').value.trim().toLocaleLowerCase(), p=$('period').value, now=KST();
@@ -56,8 +56,8 @@ function filtered(){
 function render(){
   shown=filtered();
   $('demo').textContent=demo?'실제 기록 보기':'예시 보기';
-  $('mode').textContent=demo?'예시 데이터 · 실제 기록 아님':source==='CSV'?'CSV · 가져온 기록':'CSV · 불러오기 전';
-  $('asof').textContent=!demo&&updated?'최근 가져오기 '+new Date(updated).toLocaleDateString('ko-KR',{timeZone:'Asia/Seoul'}):'';
+  $('mode').textContent=demo?'예시 데이터 · 실제 기록 아님':source==='CSV'?'CSV · 현재 탭에서만 표시':remotePhase==='ok'?'GARMIN · 공개 기록 '+fmt(remoteRecords.length)+'건':remotePhase==='error'?'GARMIN · 기록을 불러오지 못했어요':'GARMIN · 기록 불러오는 중';
+  const asof=source==='CSV'?updated:remoteUpdated; $('asof').textContent=!demo&&asof?'데이터 기준 '+new Date(asof).toLocaleDateString('ko-KR',{timeZone:'Asia/Seoul'}):'';
   $('clear').hidden=demo||!records.length;
   $('export').disabled=demo||!shown.length;
   $('count').textContent=fmt(shown.length)+'건';
@@ -70,7 +70,7 @@ function render(){
   const sums=months.map(m=>shown.reduce((n,a)=>n+(a.date.startsWith(m)?(a.m||0)/1000:0),0));
   const max=Math.max(...sums,1);
   $('chart').innerHTML=months.map((m,i)=>'<div class="bar-col" aria-label="'+m+' '+fmt(sums[i],1)+'킬로미터"><div class="bar-val">'+fmt(sums[i],1)+'</div><div class="bar-track"><i class="bar-fill" style="height:'+Math.round(sums[i]/max*100)+'%"></i></div>'+Number(m.slice(5))+'월</div>').join('');
-  $('activities').innerHTML=shown.length ? shown.slice(0,pageSize).map((a,i)=>'<button type="button" data-index="'+i+'" class="row"><span class="summary"><strong>'+escape(a.name)+'</strong><small>'+a.date+' · '+emoji[a.sport]+'</small></span>'+metric('거리',a.m==null?'—':fmt(a.m/1000,2)+' km')+metric('시간',time(a.s))+metric('페이스',speed(a))+metric('상승',a.gain==null?'—':fmt(a.gain)+' m')+'</button>').join('') : '<p class="empty">'+(sourceRecords().length?'조건에 맞는 운동이 없어요. 필터를 바꿔 보세요.':'운동 CSV를 열면 기록이 여기에 표시돼요.')+'</p>';
+  $('activities').innerHTML=shown.length ? shown.slice(0,pageSize).map((a,i)=>'<button type="button" data-index="'+i+'" class="row"><span class="summary"><strong>'+escape(a.name)+'</strong><small>'+a.date+' · '+emoji[a.sport]+'</small></span>'+metric('거리',a.m==null?'—':fmt(a.m/1000,2)+' km')+metric('시간',time(a.s))+metric('페이스',speed(a))+metric('상승',a.gain==null?'—':fmt(a.gain)+' m')+'</button>').join('') : '<p class="empty">'+(sourceRecords().length?'조건에 맞는 운동이 없어요. 필터를 바꿔 보세요.':(remotePhase==='loading'?'Garmin 기록을 불러오고 있어요.':remotePhase==='error'?'기록을 가져오지 못했어요. 새로고침하거나 운동 CSV를 열 수 있어요.':'표시할 운동 기록이 없어요.'))+'</p>';
   $('more').hidden=shown.length<=pageSize;
 }
 function metric(name,value){return '<span class="metric"><span>'+name+'</span>'+value+'</span>'}
@@ -124,6 +124,31 @@ $('csv').onchange=async e=>{const f=e.target.files?.[0];e.target.value='';if(!f)
 const csvCell=x=>{const s=String(x??'');return '"'+(/^[\s]*[=+@\-]/.test(s)&&typeof x==='string'?"'"+s:s).replaceAll('"','""')+'"'};
 $('export').onclick=()=>{if(!shown.length||demo)return;const rows=[['날짜','활동 유형','제목','거리 (km)','시간','상승고도 (m)','평균 심박수','최대 심박수'],...shown.map(a=>[a.date,emoji[a.sport],a.name,a.m==null?'':+(a.m/1000).toFixed(3),a.s==null?'':time(a.s),a.gain??'',a.hr??'',a.maxHr??''])];const u=URL.createObjectURL(new Blob(['\uFEFF',rows.map(r=>r.map(csvCell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=u;a.download='운동기록_'+KST()+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
 render();
+async function loadPublicActivities(){
+  try {
+    const res=await fetch('/strava-activities/data/activities.json',{method:'GET',cache:'no-cache',credentials:'omit',redirect:'error'});
+    if(!res.ok)throw new Error('Source unavailable');
+    const payload=await res.json();
+    if(!Array.isArray(payload.activities)||payload.activities.length>20000)throw new Error('Unexpected source');
+    const scalar=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0?x:null;
+    const used=new Set();
+    remoteRecords=payload.activities.flatMap(a=>{
+      if(!a||typeof a!=='object')return [];
+      const id=String(a.id??'');
+      const stamp=typeof a.start_date_local==='string'?a.start_date_local:'';
+      const date=stamp.slice(0,10);
+      if(!/^\d+$/.test(id)||used.has(id)||!/^\d{4}-\d{2}-\d{2}$/.test(date))return [];
+      const kind=sport(a.sport_type);
+      used.add(id);
+      return [{id:'g-'+id,date,stamp:date,sport:kind,name:typeof a.name==='string'&&a.name.trim()?a.name.trim().slice(0,220):emoji[kind],m:scalar(a.distance),s:scalar(a.elapsed_time)??scalar(a.moving_time),gain:scalar(a.elevation_gain),hr:scalar(a.average_hr),maxHr:scalar(a.max_hr)}];
+    });
+    if(payload.activities.length&&!remoteRecords.length)throw new Error('No valid activities');
+    remoteUpdated=typeof payload.synced_at==='string'&&Number.isFinite(Date.parse(payload.synced_at))?payload.synced_at:'';
+    remotePhase='ok';
+  }catch{remotePhase='error';}
+  render();
+}
+loadPublicActivities();
 
 </script>
 </html>
