@@ -1,0 +1,1 @@
+# Garmin_activities_by_Chatgpt
